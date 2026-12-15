@@ -46,7 +46,7 @@ function TaskList({ tasks, onToggleTask, onDeleteTask }) {
       </div>
 
       {filteredTasks.length === 0 ? (
-        <p className="kosong">Tidak ada tugas pada kategori ini.</p>
+        <p className="kosong">Tidak ada tugas pada kategori ini</p>
       ) : (
         <ul className="task-list">
           {filteredTasks.map((task) => (
